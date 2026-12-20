@@ -17,7 +17,7 @@
       name: "Stolik kawowy Nela",
       price: 1249,
       priceLabel: "1 249 zł",
-      keywords: ["stolik kawowy", "stolik", "lawa", "nela"],
+      keywords: ["stolik", "kawowy", "kawowa", "lawa", "nela"],
       detail: "To kompaktowy stolik z litego dębu o wymiarach 90 × 55 × 42 cm, z zaokrąglonymi krawędziami i olejowanym wykończeniem.",
       href: "index.html#bestsellery"
     },
@@ -25,7 +25,7 @@
       name: "Sofa modułowa Mondo",
       price: 4890,
       priceLabel: "4 890 zł",
-      keywords: ["sofa", "kanapa", "naroznik", "modulowa", "mondo", "boucle", "tapicerowana"],
+      keywords: ["sof", "kanap", "naroznik", "modul", "mondo", "boucle", "tapicer"],
       detail: "Moduły pozwalają dopasować układ do pokoju. Sofa ma miękką tkaninę bouclé i zdejmowane poduszki. Wymiary konkretnego układu sprawdź przed zakupem.",
       href: "index.html#bestsellery"
     },
@@ -33,7 +33,7 @@
       name: "Łóżko drewniane Luna",
       price: 2549,
       priceLabel: "2 549 zł",
-      keywords: ["lozko", "luna", "stelaz", "sypialnia", "spania"],
+      keywords: ["lozk", "lun", "stelaz", "sypialn", "span"],
       detail: "Minimalistyczne łóżko z litego dębu ma naturalne olejowane wykończenie, a stelaż jest w zestawie. Wymiary sprawdź w szczegółach produktu.",
       href: "index.html#bestsellery"
     },
@@ -41,7 +41,7 @@
       name: "Komoda Lento",
       price: 1890,
       priceLabel: "1 890 zł",
-      keywords: ["komoda", "lento", "szuflada", "szuflady", "szafka", "przechowywanie"],
+      keywords: ["komod", "lento", "szuflad", "szafk", "przechowyw"],
       detail: "Komoda z litego drewna oferuje praktyczne szuflady i naturalny rysunek słojów. To dobry wybór, gdy potrzebujesz dodatkowego miejsca do przechowywania.",
       href: "index.html#bestsellery"
     }
