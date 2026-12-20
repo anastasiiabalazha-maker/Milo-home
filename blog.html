@@ -44,6 +44,10 @@
       <button type="button" data-milo-topic="small">Urządzam mały salon</button>
       <button type="button" data-milo-topic="wood">Pielęgnacja drewna</button>
     </div>
+    <form class="milo-agent-ask">
+      <label for="milo-agent-question">Zadaj pytanie o meble</label>
+      <div class="milo-agent-input-row"><input id="milo-agent-question" name="question" type="text" maxlength="240" placeholder="Np. szukam sofy do 5000 zł" autocomplete="off"><button type="submit">Zapytaj</button></div>
+    </form>
     <div class="milo-agent-response" aria-live="polite" aria-atomic="true">
       <p class="milo-agent-answer">Wybierz temat, a podpowiem Ci, od czego zacząć.</p>
       <a class="milo-agent-link" href="index.html#bestsellery" hidden>Zobacz meble</a>

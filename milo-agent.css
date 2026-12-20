@@ -19,6 +19,14 @@
 .milo-agent-options{display:grid;gap:8px}
 .milo-agent-options button{width:100%;padding:11px 13px;border:1px solid #dfe4d7;border-radius:12px;background:#f7f5ef;color:#244735;text-align:left;font:600 12px/1.35 "DM Sans",sans-serif;cursor:pointer;transition:background .18s ease,border-color .18s ease,transform .18s ease}
 .milo-agent-options button:hover{transform:translateX(3px);border-color:#9caf87;background:#edf1e4}
+.milo-agent-ask{margin-top:13px}
+.milo-agent-ask label{display:block;margin:0 0 6px;color:#26332d;font-size:11px;font-weight:700}
+.milo-agent-input-row{display:flex;gap:7px;align-items:stretch}
+.milo-agent-input-row input{min-width:0;flex:1;padding:10px 11px;border:1px solid #dfe4d7;border-radius:10px;background:#fff;color:#26332d;font:12px/1.35 "DM Sans",sans-serif}
+.milo-agent-input-row input::placeholder{color:#68736c}
+.milo-agent-input-row input:focus-visible{outline:3px solid #a47746;outline-offset:2px}
+.milo-agent-input-row button{flex:0 0 auto;padding:0 13px;border:0;border-radius:10px;background:#315c45;color:#fffefa;font:700 12px "DM Sans",sans-serif;cursor:pointer}
+.milo-agent-input-row button:hover{background:#244735}
 .milo-agent-response{margin-top:12px;padding:12px;border-radius:12px;background:#edf1e4}
 .milo-agent-answer{margin:0;color:#26332d;font-size:12px;line-height:1.55}
 .milo-agent-link{display:inline-flex;margin-top:8px;color:#244735;font-size:12px;font-weight:700;text-decoration:underline;text-underline-offset:3px}
